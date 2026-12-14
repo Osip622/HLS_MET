@@ -1,0 +1,33 @@
+{
+    "0": {
+        "name": "find_MET",
+        "file": "hls_project.cpp",
+        "fileloc": "74",
+        "instructions": "76",
+        "total_instructions": "53957",
+        "calls": "1",
+        "basicblocks": "1",
+        "loads": {
+            "L": "2"
+        }
+    },
+    "1": {
+        "name": "find_MET_Pipeline_VITIS_LOOP_82_1",
+        "file": "hls_project.cpp",
+        "fileloc": "80",
+        "instructions": "53881",
+        "total_instructions": "53881",
+        "calls": "",
+        "basicblocks": "29",
+        "loads": {
+            "G": "19152",
+            "L": "3"
+        },
+        "stores": {
+            "L": "6"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

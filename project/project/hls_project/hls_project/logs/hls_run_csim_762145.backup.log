@@ -1,0 +1,45 @@
+  **** HLS Build v2024.2 5238294
+INFO: [HLS 200-2005] Using work_dir /home/ahead_user16/AHEAD/project/project/hls_project/hls_project 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=hls_project.cpp' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file '/home/ahead_user16/AHEAD/project/project/hls_project/hls_project.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=/home/ahead_user16/AHEAD/project/HLS_MET/LUT.h' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file '/home/ahead_user16/AHEAD/project/HLS_MET/LUT.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=hls_project.h' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file '/home/ahead_user16/AHEAD/project/project/hls_project/hls_project.h' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=hls_project_test.cpp' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file '/home/ahead_user16/AHEAD/project/project/hls_project/hls_project_test.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.top=find_MET' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(8)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vitis' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vitis'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_latency=64
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_alignment_byte_size=64
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_interface -m_axi_max_widen_bitwidth=512
+INFO: [HLS 200-435] Setting 'open_solution -flow_target vitis' configuration: config_rtl -register_reset_num=3
+INFO: [HLS 200-1465] Applying ini 'part=xcu250-figd2104-2L-e' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xcu250-figd2104-2L-e'
+INFO: [HLS 200-1465] Applying ini 'clock=100MHz' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying ini 'csim.clean=0' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(13)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from /home/ahead_user16/AHEAD/project/project/hls_project/hls_config.cfg(5)
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../hls_project_test.cpp in debug mode
+   Compiling ../../../../hls_project.cpp in debug mode
+   Generating csim.exe
+met 19370.8 phi -1.26332
+met 19696.9 phi -2.36746
+met 45829.7 phi 0.964255
+met 43837.3 phi 2.5381
+met 115802 phi 0.0117931
+met 494147 phi 0.881155
+met 8291.35 phi 0.181988
+met 12859.3 phi -0.235014
+met 12678.7 phi 0.159428
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-112] Total CPU user time: 10.28 seconds. Total CPU system time: 1.4 seconds. Total elapsed time: 11.4 seconds; peak allocated memory: 667.137 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 15s

@@ -1,0 +1,157 @@
+{
+  "0": {
+    "basicblocks": 21,
+    "calls": "12",
+    "file": "hls_project.cpp",
+    "fileloc": 74,
+    "instructions": 108,
+    "loads": {
+      "L": 4,
+      "T": 2
+    },
+    "name": "find_MET",
+    "stores": {
+      "L": 2,
+      "T": 2
+    },
+    "total_instructions": 2464
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 309,
+    "instructions": 32,
+    "name": "data",
+    "total_instructions": 279
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "2",
+    "file": "hls_fabs.h",
+    "fileloc": 12,
+    "instructions": 2,
+    "name": "generic_fabs<float>",
+    "total_instructions": 959
+  },
+  "11": {
+    "basicblocks": 1,
+    "calls": "1",
+    "file": "x_hls_utils.h",
+    "fileloc": 322,
+    "instructions": 18,
+    "loads": {
+      "L": 1
+    },
+    "name": "to_float",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 301
+  },
+  "12": {
+    "basicblocks": 7,
+    "calls": "5 4",
+    "file": "hls_project.cpp",
+    "fileloc": 13,
+    "instructions": 45,
+    "loads": {
+      "L": 4
+    },
+    "name": "fastAtan2",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 1987
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "3 3 6",
+    "file": "hls_copysign.h",
+    "fileloc": 10,
+    "instructions": 18,
+    "loads": {
+      "L": 1
+    },
+    "name": "generic_copysign<float>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 957
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 283,
+    "instructions": 55,
+    "loads": {
+      "L": 1
+    },
+    "name": "fp_struct",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 318
+  },
+  "4": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "stl_algobase.h",
+    "fileloc": 219,
+    "instructions": 8,
+    "loads": {
+      "L": 2
+    },
+    "name": "max<float>",
+    "total_instructions": 8
+  },
+  "5": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "stl_algobase.h",
+    "fileloc": 195,
+    "instructions": 8,
+    "loads": {
+      "L": 2
+    },
+    "name": "min<float>",
+    "total_instructions": 8
+  },
+  "6": {
+    "basicblocks": 1,
+    "calls": "11",
+    "file": "x_hls_utils.h",
+    "fileloc": 346,
+    "instructions": 2,
+    "name": "to_ieee",
+    "total_instructions": 303
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "8",
+    "file": "hls_project.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 2,
+    "name": "",
+    "total_instructions": 8469513
+  },
+  "8": {
+    "basicblocks": 5,
+    "calls": "",
+    "file": "LUT.h",
+    "fileloc": 23,
+    "instructions": 21901,
+    "name": "__cxx_global_var_init.1",
+    "total_instructions": 8469511
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "10",
+    "file": "fabsfloat.cpp",
+    "fileloc": 7,
+    "instructions": 2,
+    "name": "fabsf",
+    "total_instructions": 961
+  }
+}

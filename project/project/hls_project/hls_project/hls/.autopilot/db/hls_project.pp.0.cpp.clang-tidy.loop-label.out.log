@@ -1,0 +1,45 @@
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:30442:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:30442:5: note: FIX-IT applied suggested code changes
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:30456:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:30456:5: note: FIX-IT applied suggested code changes
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:30470:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:30470:5: note: FIX-IT applied suggested code changes
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:32092:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:32092:7: note: FIX-IT applied suggested code changes
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:48963:8: warning: Added loop label VITIS_LOOP_82_1:   [xilinx-label-all-loops]
+       for (int i = 0; i <7295; i+=14) {
+       ^~~
+       VITIS_LOOP_82_1: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:48963:8: note: FIX-IT applied suggested code changes
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:48969:12: warning: Added loop label VITIS_LOOP_88_2:   [xilinx-label-all-loops]
+           for (int j = 0; j < 14; j++) {
+           ^~~
+           VITIS_LOOP_88_2: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:48969:12: note: FIX-IT applied suggested code changes
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:48991:9: warning: Added loop label VITIS_LOOP_110_3:   [xilinx-label-all-loops]
+        for (int i=0; i<14; i++){
+        ^~~
+        VITIS_LOOP_110_3: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:48991:9: note: FIX-IT applied suggested code changes
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:49018:5: warning: Added loop label VITIS_LOOP_137_1:   [xilinx-label-all-loops]
+    while (count < start_line) {
+    ^~~~~
+    VITIS_LOOP_137_1: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:49018:5: note: FIX-IT applied suggested code changes
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:49023:5: warning: Added loop label VITIS_LOOP_142_2:   [xilinx-label-all-loops]
+    while (std::getline(file, line)) {
+    ^~~~~
+    VITIS_LOOP_142_2: 
+/home/ahead_user16/AHEAD/project/project/hls_project/hls_project/hls/.autopilot/db/hls_project.pp.0.cpp:49023:5: note: FIX-IT applied suggested code changes

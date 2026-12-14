@@ -1,0 +1,33 @@
+INFO: [SIM 2] *************** CSIM start ***************
+INFO: [SIM 4] CSIM will launch CLANG as the compiler.
+   Compiling ../../../../hls_project.cpp in debug mode
+   Generating csim.exe
+totex 3.22055e+34
+totey -6.24928e+06
+met inf phi -1.94044e-28
+totex 6.18168e+34
+totey 528875
+met inf phi 8.55553e-30
+totex 6.18168e+34
+totey 2.26072e+07
+met inf phi 3.65713e-28
+totex 6.18168e+34
+totey 6.36664e+06
+met inf phi 1.02992e-28
+totex 6.18168e+34
+totey 2.96648e+06
+met inf phi 4.79882e-29
+totex 6.18168e+34
+totey 3.32002e+07
+met inf phi 5.37075e-28
+totex 6.18168e+34
+totey 909598
+met inf phi 1.47144e-29
+totex 6.18168e+34
+totey 7.86834e+06
+met inf phi 1.27285e-28
+totex 6.18168e+34
+totey 2.08287e+06
+met inf phi 3.36942e-29
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

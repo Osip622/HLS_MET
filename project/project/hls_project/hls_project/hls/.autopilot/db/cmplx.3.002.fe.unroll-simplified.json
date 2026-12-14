@@ -1,0 +1,135 @@
+{
+  "0": {
+    "basicblocks": 409,
+    "calls": "10",
+    "file": "hls_project.cpp",
+    "fileloc": 74,
+    "instructions": 2715,
+    "loads": {
+      "G": 42,
+      "T": 14
+    },
+    "name": "find_MET",
+    "stores": {
+      "T": 2
+    },
+    "total_instructions": 2828
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 283,
+    "instructions": 8,
+    "name": "fp_struct",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 8
+  },
+  "10": {
+    "basicblocks": 1,
+    "calls": "9 6",
+    "file": "hls_project.cpp",
+    "fileloc": 13,
+    "instructions": 29,
+    "loads": {
+      "L": 2
+    },
+    "name": "fastAtan2",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 113
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "3",
+    "file": "x_hls_utils.h",
+    "fileloc": 346,
+    "instructions": 2,
+    "name": "to_ieee",
+    "total_instructions": 16
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "8",
+    "file": "x_hls_utils.h",
+    "fileloc": 322,
+    "instructions": 5,
+    "loads": {
+      "L": 1
+    },
+    "name": "to_float",
+    "total_instructions": 14
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "1 2",
+    "file": "hls_copysign.h",
+    "fileloc": 10,
+    "instructions": 7,
+    "name": "generic_copysign<float>",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 31
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "7",
+    "file": "fabsfloat.cpp",
+    "fileloc": 7,
+    "instructions": 2,
+    "name": "fabsf",
+    "total_instructions": 35
+  },
+  "6": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "stl_algobase.h",
+    "fileloc": 219,
+    "instructions": 5,
+    "loads": {
+      "L": 2
+    },
+    "name": "max<float>",
+    "total_instructions": 5
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "4",
+    "file": "hls_fabs.h",
+    "fileloc": 12,
+    "instructions": 2,
+    "name": "generic_fabs<float>",
+    "total_instructions": 33
+  },
+  "8": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "x_hls_utils.h",
+    "fileloc": 309,
+    "instructions": 9,
+    "loads": {
+      "L": 3
+    },
+    "name": "data",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 9
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "stl_algobase.h",
+    "fileloc": 195,
+    "instructions": 5,
+    "loads": {
+      "L": 2
+    },
+    "name": "min<float>",
+    "total_instructions": 5
+  }
+}
